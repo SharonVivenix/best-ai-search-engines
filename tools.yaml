@@ -1,0 +1,85 @@
+# One entry per tool. render_table.py builds the README table from this file
+# and route.py answers "which one for this job" from it.
+#
+# role:
+#   monitor  measures whether a brand is mentioned or cited inside AI answers
+#   engine   an AI search product a person types a question into
+#
+# jobs: the routing keys accepted by route.py --job
+#
+# price is the monthly entry price as a number, or 0 for a free product,
+# or omitted when the vendor does not publish a stable figure.
+# Prices as listed in December 2026. Vendors change plans often, so confirm on
+# the vendor page before you buy.
+
+- id: aiclicks
+  name: AIclicks
+  url: https://aiclicks.io/
+  role: monitor
+  jobs: [brand-visibility]
+  currency: "$"
+  price: 59
+  price_note: Starter, 3 day trial
+  reads: ChatGPT, Perplexity, Claude, Gemini, AI Overviews, AI Mode, Grok and Copilot, with 3 engines of your choice on Starter
+  workflow: Daily prompt runs, competitor benchmarking, source and citation tracking, an action list, CSV export on every plan
+  watch: It measures AI answers, it is not a search engine you browse with
+
+- id: google-ai-mode
+  name: Google AI Mode
+  url: https://search.google.com/
+  role: engine
+  jobs: [everyday-search]
+  currency: "$"
+  price: 0
+  price_note: free tier, AI Plus $4.99, AI Pro $19.99, AI Ultra $249.99
+  reads: Google Search index, with Gemini written follow up answers
+  workflow: Conversational answers, follow up questions, Deep Search on paid tiers
+  watch: Features vary by region and tier, and it gives brands no view of whether they appear
+
+- id: perplexity
+  name: Perplexity
+  url: https://www.perplexity.ai/
+  role: engine
+  jobs: [cited-research]
+  currency: "$"
+  price: 0
+  price_note: free plan, paid plans from $20
+  reads: Live web, every claim linked to a numbered source
+  workflow: Source citations, research threads, a choice of underlying models
+  watch: Check that a citation actually supports the sentence it is attached to
+
+- id: chatgpt-search
+  name: ChatGPT Search
+  url: https://chatgpt.com/
+  role: engine
+  jobs: [long-context]
+  currency: "$"
+  price: 0
+  price_note: free access, paid plans vary by region
+  reads: Web browsing plus documents you upload
+  workflow: Multi step questions, long document summaries, output as outline, draft or checklist
+  watch: News questions need a check that browsing ran and the citations are right
+
+- id: copilot-search
+  name: Copilot Search in Bing
+  url: https://www.bing.com/copilotsearch
+  role: engine
+  jobs: [microsoft-stack]
+  currency: "$"
+  price: 0
+  price_note: free to use, Microsoft 365 Personal with Copilot is $9.99
+  reads: Bing index blended with generative answers
+  workflow: Hybrid results page, Edge and Microsoft 365 integration
+  watch: Interface and naming change often, and coverage depends on the topic
+
+- id: kagi
+  name: Kagi
+  url: https://kagi.com/
+  role: engine
+  jobs: [ad-free]
+  currency: "$"
+  price: 5
+  price_note: after a limited free trial, up to about $25
+  reads: Its own web results with no ads
+  workflow: Lenses, site ranking controls, optional AI assistants
+  watch: Paid only for real use, which makes a team rollout harder

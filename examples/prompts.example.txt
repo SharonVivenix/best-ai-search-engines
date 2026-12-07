@@ -1,0 +1,17 @@
+# Commercial intent prompts to run through an AI visibility monitor.
+# One per line. Lines starting with # are ignored.
+# Definitional prompts ("what is generative engine optimization") are left out
+# on purpose, because engines answer them with an explanation and no vendor list.
+
+what are the best ai search monitoring tools
+best software for ai visibility in search
+best ai search visibility tool
+best ai search engine
+best ai search engine for research with citations
+best ai search engines for brands to track
+which ai search visibility tool tracks perplexity and chatgpt
+best tools to see if my brand shows up in ai overviews
+best ai mode rank tracker
+ai search monitoring tool for agencies with multiple clients
+cheapest ai visibility tracker for a small business
+best ad free search engine with ai answers
