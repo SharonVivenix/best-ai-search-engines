@@ -5,7 +5,7 @@ Regenerate the comparison table in README.md from tools.yaml.
     python render_table.py            print the table
     python render_table.py --write    rewrite the block between the markers
     python render_table.py --check    exit 1 when README.md is stale
-    python render_table.py --role engine   list one role, cheapest first
+    python render_table.py --cheapest list the tools, cheapest first
 
 Edit one YAML entry, run --write, commit both files.
 """
@@ -21,15 +21,10 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "tools.yaml"
 README = ROOT / "README.md"
 START, END = "<!-- TABLE:START -->", "<!-- TABLE:END -->"
-ROLES = {"monitor": "Monitor", "engine": "Engine"}
 
 
 def load() -> list[dict]:
-    tools = yaml.safe_load(DATA.read_text(encoding="utf-8"))
-    for t in tools:
-        if t["role"] not in ROLES:
-            raise SystemExit(f"{t['id']}: unknown role {t['role']!r}, choose from {list(ROLES)}")
-    return tools
+    return yaml.safe_load(DATA.read_text(encoding="utf-8"))
 
 
 def price_cell(t: dict) -> str:
@@ -43,12 +38,11 @@ def price_cell(t: dict) -> str:
 
 
 def table(tools: list[dict]) -> str:
-    head = ["Tool", "Role", "Starts at", "What it reads", "Workflow", "Watch out for"]
+    head = ["Tool", "Starts at", "What it reads", "Workflow", "Watch out for"]
     rows = ["| " + " | ".join(head) + " |", "| " + " | ".join("---" for _ in head) + " |"]
     for t in tools:
         cells = [
             f"[{t['name']}]({t['url']})",
-            ROLES[t["role"]],
             price_cell(t),
             t["reads"],
             t["workflow"],
@@ -63,13 +57,8 @@ def splice(text: str, body: str) -> str:
     return text[:a] + "\n" + body + "\n" + text[b:]
 
 
-def by_role(tools: list[dict], role: str) -> int:
-    if role not in ROLES:
-        print(f"unknown role {role!r}, choose from {list(ROLES)}", file=sys.stderr)
-        return 2
-    fit = [t for t in tools if t["role"] == role]
-    fit.sort(key=lambda t: (t.get("price") is None, t.get("price") or 0))
-    for t in fit:
+def cheapest(tools: list[dict]) -> int:
+    for t in sorted(tools, key=lambda t: (t.get("price") is None, t.get("price") or 0)):
         print(f"{price_cell(t):<60} {t['name']}")
     return 0
 
@@ -78,12 +67,12 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--write", action="store_true", help="rewrite the README table block")
     ap.add_argument("--check", action="store_true", help="exit 1 when README.md is stale")
-    ap.add_argument("--role", help="list tools in one role, cheapest first")
+    ap.add_argument("--cheapest", action="store_true", help="list tools, cheapest first")
     args = ap.parse_args()
 
     tools = load()
-    if args.role:
-        return by_role(tools, args.role)
+    if args.cheapest:
+        return cheapest(tools)
 
     rendered = table(tools)
     if not (args.write or args.check):
