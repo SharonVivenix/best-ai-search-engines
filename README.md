@@ -73,15 +73,15 @@ The default for everyday web search. It answers in conversation inside Google Se
 
 ### 2. Perplexity
 
-Built around the citation. Each answer carries numbered sources, which makes it the quickest engine for checking a claim and a good fit for research that needs several angles. Paid plans start at $20 a month and a free plan exists. Check that each link supports the sentence beside it, because mismatched citations do happen. Brands that want to see their own citations can use a [Perplexity tracker](https://aiclicks.io/trackers/perplexity-tracker).
+Built around the citation. Each answer carries numbered sources, which makes it the quickest engine for checking a claim and a good fit for research that needs several angles. Paid plans start at $20 a month and a free plan exists. Check that each link supports the sentence beside it, because mismatched citations do happen.
 
 ### 3. ChatGPT Search
 
-The engine for messy, multi step questions. It holds long documents in context, and the output can move from answer to outline to draft to checklist inside one thread. Free access exists and paid tiers depend on region. On news sensitive topics, confirm that browsing ran and that the citations are present and correct. A [ChatGPT tracker](https://aiclicks.io/trackers/chatgpt-ai-tracker) shows whether your own brand makes it into those answers.
+The engine for messy, multi step questions. It holds long documents in context, and the output can move from answer to outline to draft to checklist inside one thread. Free access exists and paid tiers depend on region. On news sensitive topics, confirm that browsing ran and that the citations are present and correct.
 
 ### 4. Copilot Search in Bing
 
-A blend of generative answers and classic Bing results, tied to Edge and Microsoft 365. Microsoft 365 Personal is listed at $9.99 a month and includes Copilot. Naming and layout change often, and coverage depends on the topic. A [Copilot visibility tracker](https://aiclicks.io/trackers/copilot-visibility-tracker) covers the brand side.
+A blend of generative answers and classic Bing results, tied to Edge and Microsoft 365. Microsoft 365 Personal is listed at $9.99 a month and includes Copilot. Naming and layout change often, and coverage depends on the topic.
 
 ### 5. Kagi
 
@@ -98,11 +98,11 @@ Plans change, so confirm on the vendor page before buying.
 
 ## What are the best AI search monitoring tools?
 
-An engine will not tell you how often it names your company, and Perplexity will not list the prompts where a competitor got the citation. That is what AI search monitoring tools are for. [AIclicks](https://aiclicks.io/) is one option, and it runs prompts on these engines daily. The [citation tracker](https://aiclicks.io/tools/ai-citation-tracker) and the guide to [measuring brand visibility](https://aiclicks.io/blog/how-to-measure-brand-visibility) are good starting points. Narrower guides cover [ChatGPT monitoring](https://aiclicks.io/blog/best-ai-search-monitoring-tools-for-chatgpt), [AI Overviews trackers](https://aiclicks.io/blog/best-ai-overview-rank-trackers) and [Gemini rank trackers](https://aiclicks.io/blog/best-gemini-rank-tracker-tools).
+An engine will not tell you how often it names your company, and Perplexity will not list the prompts where a competitor got the citation. That is what AI search monitoring tools are for. [AIclicks](https://aiclicks.io/) is one option, and it runs prompts on these engines daily. For ChatGPT specifically, see this list of [ChatGPT monitoring tools](https://aiclicks.io/blog/best-ai-search-monitoring-tools-for-chatgpt).
 
 ## Best software for AI visibility in search
 
-Visibility software answers a counting question, so compare how many prompts, engines and countries it covers at your budget. A rule that holds across tools is to track commercial intent prompts such as "best X for Y", because definitional prompts return an explanation and no vendor list. Start from [examples/prompts.example.txt](examples/prompts.example.txt), and run a free [AI visibility checker](https://aiclicks.io/tools/ai-visibility-checker) first to see where you stand. The best AI search visibility tool for you is the one that covers the engines in the table above at a prompt count you can afford, and the [pricing page](https://aiclicks.io/pricing) shows one set of tiers. The [AI SEO statistics roundup](https://aiclicks.io/blog/ai-seo-statistics-whats-changing-whats-measurable-and-what-to-do-next) lists what is measurable today, and the roundup of [tools for tracking LLM visibility](https://aiclicks.io/blog/best-tools-for-tracking-llm-visibility) compares more options.
+Visibility software answers a counting question, so compare how many prompts, engines and countries it covers at your budget. A rule that holds across tools is to track commercial intent prompts such as "best X for Y", because definitional prompts return an explanation and no vendor list. Start from [examples/prompts.example.txt](examples/prompts.example.txt), and run a free [AI visibility checker](https://aiclicks.io/tools/ai-visibility-checker) first to see where you stand. The best AI search visibility tool for you is the one that covers the engines in the table above at a prompt count you can afford.
 
 ## Which best AI search engine to use
 
