@@ -126,3 +126,11 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Corrected prices and plans with a vendor
 ## License
 
 MIT, see [LICENSE](LICENSE). The code and analysis in this repo are original to it.
+
+## Related repositories
+
+- [best-ai-search-monitoring-tools-for-chatgpt](https://github.com/SharonVivenix/best-ai-search-monitoring-tools-for-chatgpt): Best AI search monitoring tools for ChatGPT compared by collection method and data access, plus a Node script that parses answer rank.
+- [best-ai-seo-tools](https://github.com/SharonVivenix/best-ai-seo-tools): Best AI SEO tools to try in 2027, filed by stack layer: fetch, markup, measure, create.
+- [best-claude-seo-agencies](https://github.com/SharonVivenix/best-claude-seo-agencies): Best Claude SEO agencies as an evidence ledger, plus Python to audit Claude crawler access and track Claude rank per client.
+- [best-claude-seo-tracking-tools](https://github.com/SharonVivenix/best-claude-seo-tracking-tools): Best Claude SEO tracking tools compared, plus a Python tracker for Claude web search answers and a Java share of voice report.
+- [best-generative-optimization-tools](https://github.com/SharonVivenix/best-generative-optimization-tools): Best generative optimization tools as a YAML dataset with a Python CLI that picks a plan by rung, budget and engine count.
