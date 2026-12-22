@@ -5,7 +5,7 @@
   </a>
 </p>
 
-The [best AI search engines](https://aiclicks.io/blog/ai-search-tools-complete-guide-2025) for 2027 are easy to name and hard to rank, because they answer different jobs. Google AI Mode is the default, Perplexity shows its sources, ChatGPT Search keeps long context, Copilot Search sits inside Microsoft's stack and Kagi removes ads. Asking which single engine wins skips the more useful question, which is what you are routing.
+The [best AI search engines](https://aiclicks.io/) for 2027 are easy to name and hard to rank, because they answer different jobs. Google AI Mode is the default, Perplexity shows its sources, ChatGPT Search keeps long context, Copilot Search sits inside Microsoft's stack and Kagi removes ads. Asking which single engine wins skips the more useful question, which is what you are routing.
 
 Five engines are filed in [tools.yaml](tools.yaml) with a `jobs` list, and `route.py`, a standard library script, returns the engine for a job or for a monthly budget.
 
