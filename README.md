@@ -129,6 +129,7 @@ MIT, see [LICENSE](LICENSE). The code and analysis in this repo are original to 
 
 ## Related repositories
 
+- [best-ai-optimization-tools](https://github.com/SharonVivenix/best-ai-optimization-tools): 22 AI visibility tools scored on a seven step loop, with a cheapest stack calculator.
 - [best-ai-search-monitoring-tools-for-chatgpt](https://github.com/SharonVivenix/best-ai-search-monitoring-tools-for-chatgpt): Best AI search monitoring tools for ChatGPT compared by collection method and data access, plus a Node script that parses answer rank.
 - [best-ai-seo-tools](https://github.com/SharonVivenix/best-ai-seo-tools): Best AI SEO tools to try in 2027, filed by stack layer: fetch, markup, measure, create.
 - [best-claude-seo-agencies](https://github.com/SharonVivenix/best-claude-seo-agencies): Best Claude SEO agencies as an evidence ledger, plus Python to audit Claude crawler access and track Claude rank per client.
