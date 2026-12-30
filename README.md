@@ -56,20 +56,20 @@ Generated from [tools.yaml](tools.yaml) by [render_table.py](render_table.py). R
 <!-- TABLE:START -->
 | Tool | Starts at | What it reads | Workflow | Watch out for |
 | --- | --- | --- | --- | --- |
-| [Google AI Mode](https://search.google.com/) | Free (free tier, AI Plus $4.99, AI Pro $19.99, AI Ultra $249.99) | Google Search index, with Gemini written follow up answers | Conversational answers, follow up questions, Deep Search on paid tiers | Features vary by region and tier, and it gives brands no view of whether they appear |
+| [Google AI Mode](https://search.google.com/) | Free (free tier, AI Plus $7.99, AI Pro $19.99, AI Ultra $99.99 or $199.99) | Google Search index, with Gemini written follow up answers | Conversational answers, follow up questions, Deep Search on paid tiers | Features vary by region and tier, and it gives brands no view of whether they appear |
 | [Perplexity](https://www.perplexity.ai/) | Free (free plan, paid plans from $20) | Live web, every claim linked to a numbered source | Source citations, research threads, a choice of underlying models | Check that a citation actually supports the sentence it is attached to |
 | [ChatGPT Search](https://chatgpt.com/) | Free (free access, paid plans vary by region) | Web browsing plus documents you upload | Multi step questions, long document summaries, output as outline, draft or checklist | News questions need a check that browsing ran and the citations are right |
 | [Copilot Search in Bing](https://www.bing.com/copilotsearch) | Free (free to use, Microsoft 365 Personal with Copilot is $9.99) | Bing index blended with generative answers | Hybrid results page, Edge and Microsoft 365 integration | Interface and naming change often, and coverage depends on the topic |
 | [Kagi](https://kagi.com/) | $5/mo (after a limited free trial, up to about $25) | Its own web results with no ads | Lenses, site ranking controls, optional AI assistants | Paid only for real use, which makes a team rollout harder |
 <!-- TABLE:END -->
 
-Prices are the entry figures listed in December 2026. The Copilot figure is the Microsoft 365 Personal price that includes Copilot, not a standalone Copilot Search charge. ChatGPT Search lists no premium price here because the paid tiers differ by region.
+Prices are the entry figures listed on 30 December, heading into 2027. They are US prices, and other regions differ. The Copilot figure is the Microsoft 365 Personal price that includes Copilot, not a standalone Copilot Search charge. ChatGPT Search lists no premium price here because the paid tiers differ by region.
 
 ## The engines
 
 ### 1. Google AI Mode
 
-The default for everyday web search. It answers in conversation inside Google Search, takes follow up questions, and has broad coverage that includes local and long tail queries. A free tier exists. AI Plus is $4.99 a month, Google AI Pro is $19.99 and AI Ultra is $249.99. Google labels parts of it experimental through Search Labs, so answers can be wrong and features differ by region and tier. For brands, the missing piece is visibility data, and an [AI Mode visibility tracker](https://aiclicks.io/trackers/google-ai-mode-visibility-tracker) fills that gap.
+The default for everyday web search. It answers in conversation inside Google Search, takes follow up questions, and has broad coverage that includes local and long tail queries. A free tier exists. AI Plus is $7.99 a month, Google AI Pro is $19.99 and AI Ultra comes in two sizes at $99.99 and $199.99. Google labels parts of it experimental through Search Labs, so answers can be wrong and features differ by region and tier. For brands, the missing piece is visibility data, and an [AI Mode visibility tracker](https://aiclicks.io/trackers/google-ai-mode-visibility-tracker) fills that gap.
 
 ### 2. Perplexity
 
@@ -90,7 +90,7 @@ A paid, user funded engine with no ads. Lenses and site ranking controls let you
 ## How the five were picked
 
 * The job it does best, in a form a normal user can verify in one session.
-* The entry price in December 2026, with the cheapest paid step written down.
+* The entry price on 30 December, heading into 2027, with the cheapest paid step written down.
 * One real limit per engine, recorded in the `watch` field.
 * A `jobs` key so the engine can be routed to, not only read about.
 

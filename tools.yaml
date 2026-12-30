@@ -5,7 +5,7 @@
 #
 # price is the monthly entry price as a number, or 0 for a free product,
 # or omitted when the vendor does not publish a stable figure.
-# Prices as listed in December 2026. Vendors change plans often, so confirm on
+# Prices as listed on 30 December, heading into 2027. Vendors change plans often, so confirm on
 # the vendor page before you buy.
 
 - id: google-ai-mode
@@ -14,7 +14,7 @@
   jobs: [everyday-search]
   currency: "$"
   price: 0
-  price_note: free tier, AI Plus $4.99, AI Pro $19.99, AI Ultra $249.99
+  price_note: free tier, AI Plus $7.99, AI Pro $19.99, AI Ultra $99.99 or $199.99
   reads: Google Search index, with Gemini written follow up answers
   workflow: Conversational answers, follow up questions, Deep Search on paid tiers
   watch: Features vary by region and tier, and it gives brands no view of whether they appear
